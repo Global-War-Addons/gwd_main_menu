@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+  <string id="st_gwd_main_menu_rus"><text>RU</text></string>
+  <string id="st_gwd_main_menu_eng"><text>EN</text></string>
+  <string id="st_gwd_main_menu_series"><text>S T A L K E R</text></string>
+  <string id="st_gwd_main_menu_title"><text>GLOBAL</text></string>
+  <string id="st_gwd_main_menu_suffix"><text>WAR</text></string>
+  <string id="st_gwd_main_menu_war"><text>New War</text></string>
+  <string id="st_gwd_main_menu_load"><text>Load</text></string>
+  <string id="st_gwd_main_menu_factions"><text>Faction Editor</text></string>
+  <string id="st_gwd_main_menu_medal"><text>Achievements</text></string>
+  <string id="st_gwd_main_menu_options"><text>Options</text></string>
+  <string id="st_gwd_main_menu_exit"><text>Exit</text></string>
+</string_table>
