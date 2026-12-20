@@ -1,0 +1,11 @@
+<string_table>
+  <string id="st_gwd_loading_iskra">
+    <text>Позывной «Искра»</text>
+  </string>
+  <string id="st_gwd_loading_iskra_desc">
+    <text>Искра и её напарница идут по ночной Припяти мимо «Жарки».</text>
+  </string>
+  <string id="st_gwd_loading_iskra_ready">
+    <text>Нажмите любую клавишу</text>
+  </string>
+</string_table>

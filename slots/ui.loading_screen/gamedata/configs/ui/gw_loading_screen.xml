@@ -1,0 +1,32 @@
+<w>
+  <layer x="0" y="0" width="1024" height="768" stretch="1">
+    <texture r="255" g="255" b="255">ui\gwd_loading_iskra\scene</texture>
+  </layer>
+  <layer x="366" y="351" width="98" height="97" stretch="1" pulse_ms="1700">
+    <texture r="255" g="255" b="255">ui\gwd_loading_iskra\glow</texture>
+  </layer>
+  <layer x="48" y="535" width="322" height="34">
+    <text r="255" g="138" b="104" font="letterica25" align="l" vert_align="c">st_gwd_loading_iskra</text>
+  </layer>
+  <layer x="48" y="587" width="276" height="36" bind="level">
+    <text r="243" g="235" b="222" font="letterica25" align="l" vert_align="c" />
+  </layer>
+  <layer x="324" y="587" width="65" height="36" bind="percent">
+    <text r="255" g="138" b="104" font="letterica25" align="r" vert_align="c" />
+  </layer>
+  <layer x="48" y="630" width="341" height="24" stretch="1">
+    <texture r="255" g="255" b="255">ui\gwd_loading_iskra\track</texture>
+  </layer>
+  <layer x="48" y="630" width="341" height="24" stretch="1" bind="progress">
+    <texture r="255" g="255" b="255">ui\gwd_loading_iskra\fill</texture>
+  </layer>
+  <layer x="48" y="630" width="341" height="24" stretch="1">
+    <texture r="255" g="255" b="255">ui\gwd_loading_iskra\bezel</texture>
+  </layer>
+  <layer x="48" y="665" width="341" height="34" when="loading" bind="phase">
+    <text r="243" g="235" b="222" font="letterica18" align="l" vert_align="c" />
+  </layer>
+  <layer x="48" y="665" width="341" height="34" when="ready" pulse_ms="2200">
+    <text r="255" g="138" b="104" font="letterica18" align="l" vert_align="c">st_gwd_loading_iskra_ready</text>
+  </layer>
+</w>

@@ -1,0 +1,11 @@
+<string_table>
+  <string id="st_gwd_loading_iskra">
+    <text>Call Sign “Spark”</text>
+  </string>
+  <string id="st_gwd_loading_iskra_desc">
+    <text>Spark and her partner pass a flickering heat anomaly in Pripyat at night.</text>
+  </string>
+  <string id="st_gwd_loading_iskra_ready">
+    <text>Press any key</text>
+  </string>
+</string_table>
